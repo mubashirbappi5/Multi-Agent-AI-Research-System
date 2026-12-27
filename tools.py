@@ -90,4 +90,3 @@ def scrape_url(url:str)->str:
 
 
 
-print(scrape_url.invoke("https://www.thedailystar.net/news/bangladesh/news/extradition-or-no-entry-hasina-4370556"))

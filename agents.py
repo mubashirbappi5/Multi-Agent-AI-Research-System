@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # model 
-llm = ChatGoogleGenerativeAI(model="gemini-4-hydrogen")
+llm = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite")
 
 # 1st agent
 
