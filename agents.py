@@ -19,3 +19,12 @@ def build_search_agent():
         tools=[web_search]
     )
 
+# 2nd agent 
+def buld_reader_agent():
+    return create_agent(
+        model=llm,
+        tools=[
+            scrape_url
+        ]
+    )
+
