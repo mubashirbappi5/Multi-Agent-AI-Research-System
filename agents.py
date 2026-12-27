@@ -11,3 +11,11 @@ load_dotenv()
 # model 
 llm = ChatGoogleGenerativeAI(model="gemini-4-hydrogen")
 
+# 1st agent
+
+def build_search_agent():
+    return create_agent(
+        model=llm,
+        tools=[web_search]
+    )
+
